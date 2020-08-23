@@ -1,3 +1,12 @@
+## 0.16.0
+
+New filters for page and referrer urls
+
+![image](https://user-images.githubusercontent.com/477975/90971718-8806e700-e4c7-11ea-82d0-aed6158a31c6.png)
+
+- Respect user's do not track setting
+- Several updates to docker files
+
 ## 0.13.0
 
 Build update
