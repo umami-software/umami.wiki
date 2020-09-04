@@ -1,16 +1,10 @@
-# umami wiki
-
 ## Resources
 
 **Website** - https://umami.is
 
 **Documentation** - https://umami.is/docs
 
+## Contributing
 
-## Deployment
-
-*articles here*
-
-## External links
-
-- [Self-hosted analytics with umami on Vercel](https://dev.to/vvo/self-hosted-analytics-with-umami-on-vercel-55ma)
+The most up to date information will be available on the website. If you would like to add content
+you can submit a PR to https://github.com/mikecao/umami.is.
