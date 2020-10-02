@@ -1,4 +1,4 @@
-Below is a list of strings currently not translated since v0.62.0. This list will be regularly updated.
+Below is a list of strings currently not translated since v0.72.0. This list will be regularly updated.
 
 **Note that some strings may have the same translation as English.**
 
@@ -14,11 +14,9 @@ Below is a list of strings currently not translated since v0.62.0. This list wil
 * metrics.device.tablet: Tablet
 
 ## de-DE.json
-* button.dismiss: Dismiss
 * label.administrator: Administrator
 * label.domain: Domain
 * label.name: Name
-* message.new-version-available: A new version of umami {version} is available!
 * metrics.browsers: Browsers
 * metrics.device.desktop: Desktop
 * metrics.device.laptop: Laptop
@@ -70,14 +68,16 @@ Below is a list of strings currently not translated since v0.62.0. This list wil
 * metrics.pages: Pages
 
 ## ja-JP.json
-* button.dismiss: Dismiss
-* message.new-version-available: A new version of umami {version} is available!
 * message.powered-by: Powered by {name}
 
 ## mn-MN.json
-* button.dismiss: Dismiss
-* message.new-version-available: A new version of umami {version} is available!
 * message.powered-by: Powered by {name}
+
+## nb-NO.json
+* label.administrator: Administrator
+* label.dashboard: Dashboard
+* metrics.device.desktop: Desktop
+* metrics.device.laptop: Laptop
 
 ## nl-NL.json
 * button.dismiss: Dismiss
@@ -95,9 +95,22 @@ Below is a list of strings currently not translated since v0.62.0. This list wil
 * metrics.device.tablet: Tablet
 * title.tracking-code: Tracking code
 
+## pt-PT.json
+* label.dashboard: Dashboard
+* label.websites: Websites
+* metrics.device.desktop: Desktop
+* metrics.device.tablet: Tablet
+* metrics.referrers: Referrers
+
+## ro-RO.json
+* label.administrator: Administrator
+* label.invalid: Invalid
+* label.invalid-domain: Invalid domain
+* label.username: Username
+* metrics.device.desktop: Desktop
+* metrics.device.laptop: Laptop
+
 ## ru-RU.json
-* button.dismiss: Dismiss
-* message.new-version-available: A new version of umami {version} is available!
 
 ## sv-SE.json
 * button.dismiss: Dismiss
