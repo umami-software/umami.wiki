@@ -25,8 +25,6 @@ There is a file `scripts/ignore-lang.json` which lists keys that should be ignor
 * metrics.device.tablet: Tablet
 
 ## de-DE.json
-* label.domain: Domain
-* message.log.visitor: Visitor from {country} using {browser} on {os} {device}
 
 ## el-GR.json
 * label.all: All
@@ -38,25 +36,9 @@ There is a file `scripts/ignore-lang.json` which lists keys that should be ignor
 * message.new-version-available: A new version of umami {version} is available!
 
 ## es-MX.json
-* label.all: All
-* label.all-websites: All websites
-* label.custom-range: Custom range
-* label.date-range: Date range
-* label.default-date-range: Default date range
-* label.dismiss: Dismiss
-* label.realtime: Realtime
-* label.realtime-logs: Realtime logs
-* label.refresh: Refresh
-* label.reset: Reset
-* label.single-day: Single day
-* label.timezone: Timezone
-* label.unknown: Unknown
-* message.log.visitor: Visitor from {country} using {browser} on {os} {device}
-* message.new-version-available: A new version of umami {version} is available!
 * metrics.device.desktop: Desktop
 * metrics.device.laptop: Laptop
 * metrics.device.mobile: Mobile
-* metrics.device.tablet: Tablet
 
 ## fi-FI.json
 * label.all: All
@@ -78,8 +60,6 @@ There is a file `scripts/ignore-lang.json` which lists keys that should be ignor
 * message.powered-by: Powered by {name}
 
 ## fr-FR.json
-* metrics.actions: Actions
-* metrics.pages: Pages
 
 ## id-ID.json
 * label.all: All
