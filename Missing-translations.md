@@ -121,12 +121,6 @@ There is a file `scripts/ignore-lang.json` which lists keys that should be ignor
 * message.powered-by: Powered by {name}
 
 ## mn-MN.json
-* label.all: All
-* label.all-websites: All websites
-* label.realtime: Realtime
-* label.realtime-logs: Realtime logs
-* message.log.visitor: Visitor from {country} using {browser} on {os} {device}
-* message.powered-by: Powered by {name}
 
 ## nb-NO.json
 * label.administrator: Administrator
@@ -221,3 +215,4 @@ There is a file `scripts/ignore-lang.json` which lists keys that should be ignor
 * label.realtime-logs: Realtime logs
 * message.log.visitor: Visitor from {country} using {browser} on {os} {device}
 * message.new-version-available: A new version of umami {version} is available!
+
