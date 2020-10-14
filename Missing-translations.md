@@ -25,6 +25,7 @@ There is a file `scripts/ignore-lang.json` which lists keys that should be ignor
 * metrics.device.tablet: Tablet
 
 ## de-DE.json
+**👍 Complete!**
 
 ## el-GR.json
 * label.all: All
@@ -60,6 +61,7 @@ There is a file `scripts/ignore-lang.json` which lists keys that should be ignor
 * message.powered-by: Powered by {name}
 
 ## fr-FR.json
+**👍 Complete!**
 
 ## id-ID.json
 * label.all: All
@@ -82,6 +84,7 @@ There is a file `scripts/ignore-lang.json` which lists keys that should be ignor
 * message.powered-by: Powered by {name}
 
 ## mn-MN.json
+**👍 Complete!**
 
 ## nb-NO.json
 * label.administrator: Administrator
@@ -134,8 +137,10 @@ There is a file `scripts/ignore-lang.json` which lists keys that should be ignor
 * metrics.device.laptop: Laptop
 
 ## ru-RU.json
+**👍 Complete!**
 
 ## sv-SE.json
+**👍 Complete!**
 
 ## tr-TR.json
 * label.all: All
