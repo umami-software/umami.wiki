@@ -19,19 +19,8 @@ Below is a list of strings currently not translated since v0.72.0. This list wil
 * metrics.device.tablet: Tablet
 
 ## de-DE.json
-* label.administrator: Administrator
-* label.all: All
-* label.all-websites: All websites
 * label.domain: Domain
-* label.name: Name
-* label.realtime: Realtime
-* label.realtime-logs: Realtime logs
 * message.log.visitor: Visitor from {country} using {browser} on {os} {device}
-* metrics.browsers: Browsers
-* metrics.device.desktop: Desktop
-* metrics.device.laptop: Laptop
-* metrics.device.tablet: Tablet
-* metrics.referrers: Referrers
 
 ## el-GR.json
 * label.all: All
