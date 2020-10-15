@@ -8,7 +8,7 @@ There is a file `scripts/ignore-lang.json` which lists keys that should be ignor
 
 ---
 
-## da-DK.json
+## da-DK
 * label.administrator: Administrator
 * label.all: All
 * label.all-websites: All websites
@@ -24,10 +24,10 @@ There is a file `scripts/ignore-lang.json` which lists keys that should be ignor
 * metrics.device.laptop: Laptop
 * metrics.device.tablet: Tablet
 
-## de-DE.json
+## de-DE
 **👍 Complete!**
 
-## el-GR.json
+## el-GR
 * label.all: All
 * label.all-websites: All websites
 * label.dismiss: Dismiss
@@ -36,12 +36,12 @@ There is a file `scripts/ignore-lang.json` which lists keys that should be ignor
 * message.log.visitor: Visitor from {country} using {browser} on {os} {device}
 * message.new-version-available: A new version of umami {version} is available!
 
-## es-MX.json
+## es-MX
 * metrics.device.desktop: Desktop
 * metrics.device.laptop: Laptop
 * metrics.device.mobile: Mobile
 
-## fi-FI.json
+## fi-FI
 * label.all: All
 * label.all-websites: All websites
 * label.dashboard: Dashboard
@@ -49,7 +49,7 @@ There is a file `scripts/ignore-lang.json` which lists keys that should be ignor
 * label.realtime-logs: Realtime logs
 * message.log.visitor: Visitor from {country} using {browser} on {os} {device}
 
-## fo-FO.json
+## fo-FO
 * label.administrator: Administrator
 * label.all: All
 * label.all-websites: All websites
@@ -60,10 +60,10 @@ There is a file `scripts/ignore-lang.json` which lists keys that should be ignor
 * message.new-version-available: A new version of umami {version} is available!
 * message.powered-by: Powered by {name}
 
-## fr-FR.json
+## fr-FR
 **👍 Complete!**
 
-## id-ID.json
+## id-ID
 * label.all: All
 * label.all-websites: All websites
 * label.domain: Domain
@@ -75,7 +75,7 @@ There is a file `scripts/ignore-lang.json` which lists keys that should be ignor
 * metrics.device.tablet: Tablet
 * metrics.filter.raw: Raw
 
-## ja-JP.json
+## ja-JP
 * label.all: All
 * label.all-websites: All websites
 * label.realtime: Realtime
@@ -83,10 +83,10 @@ There is a file `scripts/ignore-lang.json` which lists keys that should be ignor
 * message.log.visitor: Visitor from {country} using {browser} on {os} {device}
 * message.powered-by: Powered by {name}
 
-## mn-MN.json
+## mn-MN
 **👍 Complete!**
 
-## nb-NO.json
+## nb-NO
 * label.administrator: Administrator
 * label.all: All
 * label.all-websites: All websites
@@ -97,7 +97,7 @@ There is a file `scripts/ignore-lang.json` which lists keys that should be ignor
 * metrics.device.desktop: Desktop
 * metrics.device.laptop: Laptop
 
-## nl-NL.json
+## nl-NL
 * label.administrator: Administrator
 * label.all: All
 * label.all-websites: All websites
@@ -111,7 +111,7 @@ There is a file `scripts/ignore-lang.json` which lists keys that should be ignor
 * metrics.device.laptop: Laptop
 * metrics.device.tablet: Tablet
 
-## pt-PT.json
+## pt-PT
 * label.all: All
 * label.all-websites: All websites
 * label.dashboard: Dashboard
@@ -123,7 +123,7 @@ There is a file `scripts/ignore-lang.json` which lists keys that should be ignor
 * metrics.device.tablet: Tablet
 * metrics.referrers: Referrers
 
-## ro-RO.json
+## ro-RO
 * label.administrator: Administrator
 * label.all: All
 * label.all-websites: All websites
@@ -136,30 +136,23 @@ There is a file `scripts/ignore-lang.json` which lists keys that should be ignor
 * metrics.device.desktop: Desktop
 * metrics.device.laptop: Laptop
 
-## ru-RU.json
+## ru-RU
 **👍 Complete!**
 
-## sv-SE.json
+## sv-SE
 **👍 Complete!**
 
-## tr-TR.json
-* label.all: All
-* label.all-websites: All websites
-* label.dismiss: Dismiss
-* label.realtime: Realtime
-* label.realtime-logs: Realtime logs
-* message.log.visitor: Visitor from {country} using {browser} on {os} {device}
-* message.new-version-available: A new version of umami {version} is available!
-* metrics.device.tablet: Tablet
+## tr-TR
+**👍 Complete!**
 
-## uk-UA.json
+## uk-UA
 * label.all: All
 * label.all-websites: All websites
 * label.realtime: Realtime
 * label.realtime-logs: Realtime logs
 * message.log.visitor: Visitor from {country} using {browser} on {os} {device}
 
-## zh-CN.json
+## zh-CN
 * label.all: All
 * label.all-websites: All websites
 * label.dismiss: Dismiss
