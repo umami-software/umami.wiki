@@ -153,10 +153,4 @@ There is a file `scripts/ignore-lang.json` which lists keys that should be ignor
 * message.log.visitor: Visitor from {country} using {browser} on {os} {device}
 
 ## zh-CN
-* label.all: All
-* label.all-websites: All websites
-* label.dismiss: Dismiss
-* label.realtime: Realtime
-* label.realtime-logs: Realtime logs
-* message.log.visitor: Visitor from {country} using {browser} on {os} {device}
-* message.new-version-available: A new version of umami {version} is available!
+**👍 Complete!**
