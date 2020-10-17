@@ -64,16 +64,10 @@ There is a file `scripts/ignore-lang.json` which lists keys that should be ignor
 **👍 Complete!**
 
 ## id-ID
-* label.all: All
-* label.all-websites: All websites
 * label.domain: Domain
-* label.realtime: Realtime
-* label.realtime-logs: Realtime logs
-* message.log.visitor: Visitor from {country} using {browser} on {os} {device}
 * metrics.device.desktop: Desktop
 * metrics.device.laptop: Laptop
 * metrics.device.tablet: Tablet
-* metrics.filter.raw: Raw
 
 ## ja-JP
 * label.all: All
