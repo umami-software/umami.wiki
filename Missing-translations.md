@@ -121,7 +121,7 @@ There is a file `scripts/lang-ignore.json` which lists keys that should be ignor
 * metrics.device.tablet: Tablet
 
 ## uk-UA
-* message.log.visitor: Visitor from {country} using {browser} on {os} {device}
+**👍 Complete!**
 
 ## zh-CN
 **👍 Complete!**
