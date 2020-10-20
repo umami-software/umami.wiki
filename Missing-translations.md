@@ -25,7 +25,7 @@ There is a file `scripts/ignore-lang.json` which lists keys that should be ignor
 * metrics.device.tablet: Tablet
 
 ## de-DE
-**👍 Complete!**
+* label.domain: Domain
 
 ## el-GR
 * label.all: All
@@ -81,15 +81,7 @@ There is a file `scripts/ignore-lang.json` which lists keys that should be ignor
 **👍 Complete!**
 
 ## nb-NO
-* label.administrator: Administrator
-* label.all: All
-* label.all-websites: All websites
-* label.dashboard: Dashboard
-* label.realtime: Realtime
-* label.realtime-logs: Realtime logs
-* message.log.visitor: Visitor from {country} using {browser} on {os} {device}
-* metrics.device.desktop: Desktop
-* metrics.device.laptop: Laptop
+**👍 Complete!**
 
 ## nl-NL
 * label.administrator: Administrator
@@ -137,13 +129,9 @@ There is a file `scripts/ignore-lang.json` which lists keys that should be ignor
 **👍 Complete!**
 
 ## tr-TR
-**👍 Complete!**
+* metrics.device.tablet: Tablet
 
 ## uk-UA
-* label.all: All
-* label.all-websites: All websites
-* label.realtime: Realtime
-* label.realtime-logs: Realtime logs
 * message.log.visitor: Visitor from {country} using {browser} on {os} {device}
 
 ## zh-CN
