@@ -25,7 +25,7 @@ There is a file `scripts/lang-ignore.json` which lists keys that should be ignor
 * metrics.device.tablet: Tablet
 
 ## de-DE
-* label.domain: Domain
+**👍 Complete!**
 
 ## el-GR
 * label.all: All
@@ -124,4 +124,7 @@ There is a file `scripts/lang-ignore.json` which lists keys that should be ignor
 **👍 Complete!**
 
 ## zh-CN
+**👍 Complete!**
+
+## zh-TW
 **👍 Complete!**
