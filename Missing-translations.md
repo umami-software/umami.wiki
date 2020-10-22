@@ -8,6 +8,9 @@ There is a file `lang-ignore.json` which lists keys that should be ignored if th
 
 ---
 
+## cs-CZ
+**👍 Complete!**
+
 ## da-DK
 * label.administrator: Administrator
 * label.all: All
