@@ -15,16 +15,7 @@ There is a file called `lang-ignore.json` which lists keys that should be ignore
 
 ## da-DK
 * label.administrator: Administrator
-* label.all: All
-* label.all-websites: All websites
-* label.default-date-range: Default date range
-* label.dismiss: Dismiss
-* label.realtime: Realtime
-* label.realtime-logs: Realtime logs
 * label.reset: Reset
-* label.timezone: Timezone
-* message.log.visitor: Visitor from {country} using {browser} on {os} {device}
-* message.new-version-available: A new version of umami {version} is available!
 * metrics.device.desktop: Desktop
 * metrics.device.laptop: Laptop
 * metrics.device.tablet: Tablet
@@ -47,17 +38,15 @@ There is a file called `lang-ignore.json` which lists keys that should be ignore
 * metrics.device.mobile: Mobile
 
 ## fi-FI
-* label.all: All
-* label.all-websites: All websites
-* label.dashboard: Dashboard
-* label.realtime: Realtime
-* label.realtime-logs: Realtime logs
-* message.log.visitor: Visitor from {country} using {browser} on {os} {device}
+**👍 Complete!**
 
 ## fo-FO
 * message.powered-by: Powered by {name}
 
 ## fr-FR
+**👍 Complete!**
+
+## hi-IN
 **👍 Complete!**
 
 ## id-ID
@@ -67,7 +56,7 @@ There is a file called `lang-ignore.json` which lists keys that should be ignore
 * metrics.device.tablet: Tablet
 
 ## ja-JP
-* message.log.visitor: Visitor from {country} using {browser} on {os} {device}
+**👍 Complete!**
 
 ## mn-MN
 **👍 Complete!**
@@ -77,6 +66,13 @@ There is a file called `lang-ignore.json` which lists keys that should be ignore
 
 ## nl-NL
 **👍 Complete!**
+
+## pl-PL
+* label.administrator: Administrator
+* label.dashboard: Dashboard
+* label.name: Name
+* metrics.device.laptop: Laptop
+* metrics.device.tablet: Tablet
 
 ## pt-PT
 * label.dashboard: Dashboard
@@ -104,6 +100,9 @@ There is a file called `lang-ignore.json` which lists keys that should be ignore
 ## sv-SE
 **👍 Complete!**
 
+## ta-IN
+**👍 Complete!**
+
 ## tr-TR
 * metrics.device.tablet: Tablet
 
@@ -115,3 +114,4 @@ There is a file called `lang-ignore.json` which lists keys that should be ignore
 
 ## zh-TW
 **👍 Complete!**
+Done in 0.17s.
