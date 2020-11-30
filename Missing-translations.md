@@ -114,4 +114,4 @@ There is a file called `lang-ignore.json` which lists keys that should be ignore
 
 ## zh-TW
 **👍 Complete!**
-Done in 0.17s.
+
