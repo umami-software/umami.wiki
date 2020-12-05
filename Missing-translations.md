@@ -46,6 +46,10 @@ There is a file called `lang-ignore.json` which lists keys that should be ignore
 ## fr-FR
 **👍 Complete!**
 
+## he-IL
+* message.powered-by: Powered by {name}
+* metrics.bounce-rate: Bounce rate
+
 ## hi-IN
 **👍 Complete!**
 
@@ -114,4 +118,3 @@ There is a file called `lang-ignore.json` which lists keys that should be ignore
 
 ## zh-TW
 **👍 Complete!**
-
