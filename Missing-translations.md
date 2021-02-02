@@ -10,9 +10,6 @@ There is a file called `lang-ignore.json` which lists keys that should be ignore
 
 ---
 
-yarn run v1.22.5
-$ node scripts/check-lang.js
-
 ## cs-CZ
 **👍 Complete!**
 
