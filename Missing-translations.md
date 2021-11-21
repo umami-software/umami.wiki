@@ -10,24 +10,39 @@ There is a file called `lang-ignore.json` which lists keys that should be ignore
 
 ---
 ## ar-SA
-**👍 Complete!**
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 
 ## ca-ES
-**👍 Complete!**
+* label.reset-website: Reset statistics
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 
 ## cs-CZ
 * label.all-events: All events
+* label.reset-website: Reset statistics
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 
 ## da-DK
 * label.administrator: Administrator
 * label.all-events: All events
 * label.reset: Reset
+* label.reset-website: Reset statistics
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 * metrics.device.desktop: Desktop
 * metrics.device.laptop: Laptop
 * metrics.device.tablet: Tablet
 
 ## de-DE
-**👍 Complete!**
+* label.reset-website: Reset statistics
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 
 ## el-GR
 * label.all: All
@@ -36,42 +51,182 @@ There is a file called `lang-ignore.json` which lists keys that should be ignore
 * label.dismiss: Dismiss
 * label.realtime: Realtime
 * label.realtime-logs: Realtime logs
+* label.reset-website: Reset statistics
 * message.log.visitor: Visitor from {country} using {browser} on {os} {device}
 * message.new-version-available: A new version of umami {version} is available!
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
+
+## en-GB
+* label.accounts: Accounts
+* label.add-account: Add account
+* label.add-website: Add website
+* label.administrator: Administrator
+* label.all: All
+* label.all-events: All events
+* label.all-websites: All websites
+* label.back: Back
+* label.cancel: Cancel
+* label.change-password: Change password
+* label.confirm-password: Confirm password
+* label.copy-to-clipboard: Copy to clipboard
+* label.current-password: Current password
+* label.custom-range: Custom range
+* label.dashboard: Dashboard
+* label.date-range: Date range
+* label.default-date-range: Default date range
+* label.delete: Delete
+* label.delete-account: Delete account
+* label.delete-website: Delete website
+* label.dismiss: Dismiss
+* label.domain: Domain
+* label.edit: Edit
+* label.edit-account: Edit account
+* label.edit-website: Edit website
+* label.enable-share-url: Enable share URL
+* label.invalid: Invalid
+* label.invalid-domain: Invalid domain
+* label.last-days: Last {x} days
+* label.last-hours: Last {x} hours
+* label.logged-in-as: Logged in as {username}
+* label.login: Login
+* label.logout: Logout
+* label.more: More
+* label.name: Name
+* label.new-password: New password
+* label.password: Password
+* label.passwords-dont-match: Passwords don't match
+* label.profile: Profile
+* label.realtime: Realtime
+* label.realtime-logs: Realtime logs
+* label.refresh: Refresh
+* label.required: Required
+* label.reset: Reset
+* label.reset-website: Reset statistics
+* label.save: Save
+* label.settings: Settings
+* label.share-url: Share URL
+* label.single-day: Single day
+* label.this-month: This month
+* label.this-week: This week
+* label.this-year: This year
+* label.timezone: Timezone
+* label.today: Today
+* label.tracking-code: Tracking code
+* label.unknown: Unknown
+* label.username: Username
+* label.view-details: View details
+* label.websites: Websites
+* message.active-users: {x} current {x, plural, one {visitor} other {visitors}}
+* message.confirm-delete: Are you sure you want to delete {target}?
+* message.confirm-reset: Are you sure you want to reset {target}'s statistics?
+* message.copied: Copied!
+* message.delete-warning: All associated data will be deleted as well.
+* message.failure: Something went wrong.
+* message.get-share-url: Get share URL
+* message.get-tracking-code: Get tracking code
+* message.go-to-settings: Go to settings
+* message.incorrect-username-password: Incorrect username/password.
+* message.log.visitor: Visitor from {country} using {browser} on {os} {device}
+* message.new-version-available: A new version of umami {version} is available!
+* message.no-data-available: No data available.
+* message.no-websites-configured: You don't have any websites configured.
+* message.page-not-found: Page not found.
+* message.powered-by: Powered by {name}
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.save-success: Saved successfully.
+* message.share-url: This is the publicly shared URL for {target}.
+* message.toggle-charts: Toggle charts
+* message.track-stats: To track stats for {target}, place the following code in the {head} section of your website.
+* message.type-delete: Type {delete} in the box below to confirm.
+* message.type-reset: Type {reset} in the box below to confirm.
+* metrics.actions: Actions
+* metrics.average-visit-time: Average visit time
+* metrics.bounce-rate: Bounce rate
+* metrics.browsers: Browsers
+* metrics.countries: Countries
+* metrics.device.desktop: Desktop
+* metrics.device.laptop: Laptop
+* metrics.device.mobile: Mobile
+* metrics.device.tablet: Tablet
+* metrics.devices: Devices
+* metrics.events: Events
+* metrics.filter.combined: Combined
+* metrics.filter.domain-only: Domain only
+* metrics.filter.raw: Raw
+* metrics.operating-systems: Operating systems
+* metrics.page-views: Page views
+* metrics.pages: Pages
+* metrics.referrers: Referrers
+* metrics.unique-visitors: Unique visitors
+* metrics.views: Views
+* metrics.visitors: Visitors
 
 ## es-MX
+* label.reset-website: Reset statistics
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 * metrics.device.desktop: Desktop
 * metrics.device.laptop: Laptop
 * metrics.device.mobile: Mobile
 
 ## fa-IR
-**👍 Complete!**
+* label.reset-website: Reset statistics
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 
 ## fi-FI
 * label.all-events: All events
+* label.reset-website: Reset statistics
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 
 ## fo-FO
 * label.all-events: All events
+* label.reset-website: Reset statistics
 * message.powered-by: Powered by {name}
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 
 ## fr-FR
-**👍 Complete!**
+* label.reset-website: Reset statistics
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 
 ## he-IL
 * label.all-events: All events
+* label.reset-website: Reset statistics
 * message.powered-by: Powered by {name}
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 * metrics.bounce-rate: Bounce rate
 
 ## hi-IN
 * label.all-events: All events
+* label.reset-website: Reset statistics
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 
 ## hu-HU
 * label.domain: Domain
+* label.reset-website: Reset statistics
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 * metrics.device.laptop: Laptop
 
 ## id-ID
-* label.all-events: All events
 * label.domain: Domain
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 * metrics.device.desktop: Desktop
 * metrics.device.laptop: Laptop
 * metrics.device.tablet: Tablet
@@ -84,9 +239,13 @@ There is a file called `lang-ignore.json` which lists keys that should be ignore
 * label.password: Password
 * label.realtime: Realtime
 * label.reset: Reset
+* label.reset-website: Reset statistics
 * label.share-url: Share URL
 * label.username: Username
 * message.powered-by: Powered by {name}
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 * metrics.device.desktop: Desktop
 * metrics.device.laptop: Laptop
 * metrics.device.mobile: Mobile
@@ -95,41 +254,73 @@ There is a file called `lang-ignore.json` which lists keys that should be ignore
 
 ## ja-JP
 * label.all-events: All events
+* label.reset-website: Reset statistics
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 
 ## ko-KR
-**👍 Complete!**
+* label.reset-website: Reset statistics
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 
 ## mn-MN
-**👍 Complete!**
+* label.reset-website: Reset statistics
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 
 ## ms-MY
 * label.domain: Domain
 * label.edit: Edit
+* label.reset-website: Reset statistics
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 * metrics.device.desktop: Desktop
 * metrics.device.laptop: Laptop
 * metrics.device.tablet: Tablet
 
 ## nb-NO
 * label.all-events: All events
+* label.reset-website: Reset statistics
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 
 ## nl-NL
-**👍 Complete!**
+* label.reset-website: Reset statistics
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 
 ## pl-PL
 * label.administrator: Administrator
-* label.all-events: All events
 * label.dashboard: Dashboard
+* label.reset-website: Reset statistics
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 * metrics.device.laptop: Laptop
 * metrics.device.tablet: Tablet
 
 ## pt-BR
 * label.all-events: All events
+* label.reset-website: Reset statistics
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 * metrics.device.tablet: Tablet
 
 ## pt-PT
 * label.all-events: All events
 * label.dashboard: Dashboard
+* label.reset-website: Reset statistics
 * label.websites: Websites
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 * metrics.device.desktop: Desktop
 * metrics.device.tablet: Tablet
 * metrics.referrers: Referrers
@@ -143,35 +334,79 @@ There is a file called `lang-ignore.json` which lists keys that should be ignore
 * label.invalid-domain: Invalid domain
 * label.realtime: Realtime
 * label.realtime-logs: Realtime logs
+* label.reset-website: Reset statistics
 * label.username: Username
 * message.log.visitor: Visitor from {country} using {browser} on {os} {device}
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 * metrics.device.desktop: Desktop
 * metrics.device.laptop: Laptop
 
 ## ru-RU
-**👍 Complete!**
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 
 ## sk-SK
 * label.all-events: All events
 * label.reset: Reset
+* label.reset-website: Reset statistics
 * message.powered-by: Powered by {name}
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 * metrics.device.tablet: Tablet
+
+## sl-SI
+* label.administrator: Administrator
+* label.reset-website: Reset statistics
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 
 ## sv-SE
 * label.all-events: All events
+* label.reset-website: Reset statistics
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 
 ## ta-IN
-**👍 Complete!**
+* label.reset-website: Reset statistics
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 
 ## tr-TR
 * label.all-events: All events
+* label.reset-website: Reset statistics
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 * metrics.device.tablet: Tablet
 
 ## uk-UA
-**👍 Complete!**
+* label.reset-website: Reset statistics
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
+
+## vi-VN
+* label.websites: Websites
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
+* metrics.device.laptop: Laptop
 
 ## zh-CN
 * label.all-events: All events
+* label.reset-website: Reset statistics
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
 
 ## zh-TW
 * label.all-events: All events
+* label.reset-website: Reset statistics
+* message.reset-warning: All statistics for this website will be deleted, but your tracking code will remain intact.
+* message.toggle-charts: Toggle charts
+* message.type-reset: Type {reset} in the box below to confirm.
