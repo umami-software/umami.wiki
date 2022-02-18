@@ -17,7 +17,7 @@ Below is a list of strings currently not translated since v1.26.0
 * metrics.languages: Languages
 
 ## ca-ES
-**≡ƒæì Complete!**
+**Complete!**
 
 ## cs-CZ
 * label.all-events: All events
@@ -45,7 +45,7 @@ Below is a list of strings currently not translated since v1.26.0
 * metrics.languages: Languages
 
 ## de-DE
-**≡ƒæì Complete!**
+**Complete!**
 
 ## el-GR
 * label.all: All
@@ -173,7 +173,7 @@ Below is a list of strings currently not translated since v1.26.0
 * metrics.visitors: Visitors
 
 ## es-MX
-**≡ƒæì Complete!**
+**Complete!**
 
 ## fa-IR
 * label.all-time: All time
@@ -302,7 +302,7 @@ Below is a list of strings currently not translated since v1.26.0
 * metrics.languages: Languages
 
 ## lt-LT
-**≡ƒæì Complete!**
+**Complete!**
 
 ## mn-MN
 * label.all-time: All time
@@ -388,7 +388,7 @@ Below is a list of strings currently not translated since v1.26.0
 * metrics.languages: Languages
 
 ## ru-RU
-**≡ƒæì Complete!**
+**Complete!**
 
 ## sk-SK
 * label.all-events: All events
@@ -444,10 +444,10 @@ Below is a list of strings currently not translated since v1.26.0
 * metrics.languages: Languages
 
 ## uk-UA
-**≡ƒæì Complete!**
+**Complete!**
 
 ## ur-PK
-**≡ƒæì Complete!**
+**Complete!**
 
 ## vi-VN
 * label.all-time: All time
