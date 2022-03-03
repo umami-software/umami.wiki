@@ -7,7 +7,7 @@ You can do `npm run check-lang` to run it, or `npm run check-lang <language code
 There is a file called `lang-ignore.json` which lists keys that should be ignored if they are the same as English. You should update that as well.
 
 ---
-Below is a list of strings currently not translated since v1.26.0
+Below is a list of strings currently not translated since v1.27.0
 
 ## ar-SA
 * label.all-time: All time
